@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: match-management-api
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/matches}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    open-in-view: false
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
